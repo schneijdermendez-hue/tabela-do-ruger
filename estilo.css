@@ -1,0 +1,19 @@
+body {
+    background-color: #f5e6c8;
+}
+.container {
+    background: white;
+    border: 2px solid gold;
+}
+h2 {
+    color: rgb(154, 0, 0);
+}
+p {
+    color: #000; /* padrão preto */
+}
+table, th, td {
+    border: 1px solid rgba(54, 160, 247, 0.922);
+}
+img {
+    border-radius: 10px;
+}
